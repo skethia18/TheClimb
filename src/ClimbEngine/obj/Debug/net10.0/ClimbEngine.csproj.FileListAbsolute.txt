@@ -1,0 +1,12 @@
+/Users/kanushsethia/TheClimb/src/ClimbEngine/bin/Debug/net10.0/ClimbEngine.deps.json
+/Users/kanushsethia/TheClimb/src/ClimbEngine/bin/Debug/net10.0/ClimbEngine.dll
+/Users/kanushsethia/TheClimb/src/ClimbEngine/bin/Debug/net10.0/ClimbEngine.pdb
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.csproj.AssemblyReference.cache
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.AssemblyInfoInputs.cache
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.AssemblyInfo.cs
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.csproj.CoreCompileInputs.cache
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.dll
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/refint/ClimbEngine.dll
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ClimbEngine.pdb
+/Users/kanushsethia/TheClimb/src/ClimbEngine/obj/Debug/net10.0/ref/ClimbEngine.dll

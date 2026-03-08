@@ -1,0 +1,160 @@
+{
+    "cards": [
+      {
+        "id": "cover_1_man_free",
+        "name": "Cover 1 (Man Free)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 2,
+        "tags": ["one_high", "man_coverage", "single_safety"],
+        "beats": ["crossing_routes", "mesh", "shallow_cross"],
+        "struggles_against": ["four_verticals", "rpo"],
+        "synergies": ["double_a_gap", "overload_blitz"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_1_robber",
+        "name": "Cover 1 Robber",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 3,
+        "tags": ["one_high", "man_coverage", "robber_safety"],
+        "beats": ["mesh", "shallow_cross", "y_cross"],
+        "struggles_against": ["four_verticals", "sail_flood"],
+        "synergies": ["three_four_base", "spy_qb_contain"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_0",
+        "name": "Cover 0 (All Man)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 2,
+        "tags": ["man_coverage", "no_safety", "aggressive"],
+        "beats": ["slow_developing", "heavy_formations"],
+        "struggles_against": ["quick_game", "rpo", "screen_game"],
+        "synergies": ["zero_blitz", "bear_46"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_2",
+        "name": "Cover 2 (Tampa)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 2,
+        "tags": ["two_high", "zone", "run_support"],
+        "beats": ["short_crossing", "flat_routes"],
+        "struggles_against": ["four_verticals", "seam_routes"],
+        "synergies": ["four_three_over", "four_three_under"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_2_man",
+        "name": "Cover 2 Man",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 3,
+        "tags": ["two_high", "man_coverage", "hybrid"],
+        "beats": ["crossing_routes", "mesh"],
+        "struggles_against": ["four_verticals", "rpo"],
+        "synergies": ["nickel_425", "dime"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_3",
+        "name": "Cover 3 (Sky/Cloud)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 2,
+        "tags": ["one_high", "zone", "deep_third"],
+        "beats": ["short_game", "screen_game"],
+        "struggles_against": ["four_verticals", "sail_flood"],
+        "synergies": ["fire_zone_blitz", "three_three_five"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_3_match",
+        "name": "Cover 3 Match",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 4,
+        "tags": ["one_high", "pattern_match", "hybrid"],
+        "beats": ["mesh", "crossing_routes", "rpo"],
+        "struggles_against": ["four_verticals", "dagger"],
+        "synergies": ["fire_zone_blitz"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "quarters",
+        "name": "Cover 4 (Quarters)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 3,
+        "tags": ["two_high", "pattern_match", "rpo_stopper"],
+        "beats": ["rpo", "four_verticals", "spread_concepts"],
+        "struggles_against": ["mesh", "shallow_cross"],
+        "synergies": ["pattern_match_meg", "nickel_425"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "pattern_match_meg",
+        "name": "Pattern Match (MEG)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 4,
+        "tags": ["two_high", "pattern_match", "advanced"],
+        "beats": ["rpo", "spread_concepts", "mesh"],
+        "struggles_against": ["shallow_cross", "levels"],
+        "synergies": ["quarters", "cover_3_match"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cover_6",
+        "name": "Cover 6 (Quarter-Quarter-Half)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 4,
+        "tags": ["two_high", "hybrid", "asymmetric"],
+        "beats": ["sail_flood", "drive_smash"],
+        "struggles_against": ["mesh", "shallow_cross"],
+        "synergies": ["quarters", "cover_3"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "bracket_banjo",
+        "name": "Bracket / Banjo",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 3,
+        "tags": ["man_coverage", "double_team", "elite_wr_counter"],
+        "beats": ["star_receiver", "mesh"],
+        "struggles_against": ["hi_lo_spacing", "flood_concepts"],
+        "synergies": ["cover_1_man_free", "cover_1_robber"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "press_man",
+        "name": "Press Man (Bail/Stay)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 3,
+        "tags": ["man_coverage", "press", "physical"],
+        "beats": ["timing_routes", "shallow_cross"],
+        "struggles_against": ["speed_releases", "fade_routes"],
+        "synergies": ["zero_blitz", "double_a_gap"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "two_high_shell",
+        "name": "Two-High Shell (2-Read)",
+        "library": "DPGC",
+        "type": "coverage",
+        "install_difficulty": 3,
+        "tags": ["two_high", "disguise", "safe"],
+        "beats": ["rpo", "vertical_concepts"],
+        "struggles_against": ["mesh", "shallow_cross"],
+        "synergies": ["simulated_pressure", "quarters"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      }
+    ]
+  }

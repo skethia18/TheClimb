@@ -1,0 +1,136 @@
+{
+    "cards": [
+      {
+        "id": "double_a_gap",
+        "name": "A-Gap Double A",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["interior_pressure", "lb_blitz", "disruptive"],
+        "beats": ["slow_developing", "play_action"],
+        "struggles_against": ["quick_game", "rpo"],
+        "synergies": ["cover_0", "cover_1_man_free"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "overload_blitz",
+        "name": "Overload (Edge + LB)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 2,
+        "tags": ["edge_pressure", "lb_blitz", "one_side_heavy"],
+        "beats": ["slide_protection", "slow_developing"],
+        "struggles_against": ["hot_routes", "screen_game"],
+        "synergies": ["cover_1_man_free", "cover_3"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "fire_zone_blitz",
+        "name": "Fire Zone Blitz",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 4,
+        "tags": ["pressure", "zone_behind", "five_man"],
+        "beats": ["quick_game", "hot_routes"],
+        "struggles_against": ["screen_game", "check_down_heavy"],
+        "synergies": ["cover_3", "cover_3_match"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "zero_blitz",
+        "name": "Zero Blitz (6+ Man)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["all_man", "six_man_pressure", "aggressive"],
+        "beats": ["slow_developing", "heavy_formations"],
+        "struggles_against": ["quick_game", "rpo", "screen_game"],
+        "synergies": ["cover_0", "bear_46"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "safety_blitz",
+        "name": "Safety Blitz (SS/FS)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["secondary_pressure", "unexpected", "disguise"],
+        "beats": ["max_protect", "slow_developing"],
+        "struggles_against": ["quick_game", "rpo", "screen_game"],
+        "synergies": ["cover_1_man_free", "cover_3"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "cb_blitz",
+        "name": "CB Blitz (Corner)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["secondary_pressure", "unexpected", "perimeter"],
+        "beats": ["outside_heavy_protection", "slow_developing"],
+        "struggles_against": ["hot_routes", "quick_slants", "screen_game"],
+        "synergies": ["cover_0", "cover_1_man_free"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "simulated_pressure",
+        "name": "Simulated Pressure (4-Man Look)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 4,
+        "tags": ["disguise", "four_man_rush", "coverage_behind"],
+        "beats": ["hot_route_qbs", "quick_game"],
+        "struggles_against": ["patient_qbs", "checkdown_heavy"],
+        "synergies": ["two_high_shell", "cover_3_match"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "delayed_creeper",
+        "name": "Delayed / Creeper Blitz",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 4,
+        "tags": ["delayed", "disguise", "late_pressure"],
+        "beats": ["quick_release_qbs", "hot_route_heavy"],
+        "struggles_against": ["patient_qbs", "screen_game"],
+        "synergies": ["simulated_pressure", "fire_zone_blitz"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "max_cover",
+        "name": "Max Cover (Drop 8)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["coverage_heavy", "three_man_rush", "prevent"],
+        "beats": ["shot_plays", "four_verticals", "explosive_offenses"],
+        "struggles_against": ["quick_game", "check_down_heavy", "rpo"],
+        "synergies": ["cover_2", "quarters"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "zone_dog",
+        "name": "Zone Dog (LB + Zone)",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["lb_blitz", "zone_behind", "hybrid"],
+        "beats": ["slow_developing", "play_action"],
+        "struggles_against": ["hot_routes", "flat_routes"],
+        "synergies": ["cover_3", "fire_zone_blitz"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "gut_interior",
+        "name": "Gut / Interior Blitz",
+        "library": "DC",
+        "type": "blitz",
+        "install_difficulty": 3,
+        "tags": ["interior_pressure", "dl_stunt", "disruptive"],
+        "beats": ["slow_developing", "max_protect"],
+        "struggles_against": ["quick_game", "rpo"],
+        "synergies": ["interior_stunt", "double_a_gap"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      }
+    ]
+  }

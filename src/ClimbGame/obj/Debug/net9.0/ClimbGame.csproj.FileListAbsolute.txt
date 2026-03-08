@@ -1,0 +1,5 @@
+/Users/kanushsethia/TheClimb/src/ClimbGame/obj/Debug/net9.0/ClimbGame.csproj.AssemblyReference.cache
+/Users/kanushsethia/TheClimb/src/ClimbGame/obj/Debug/net9.0/ClimbGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kanushsethia/TheClimb/src/ClimbGame/obj/Debug/net9.0/ClimbGame.AssemblyInfoInputs.cache
+/Users/kanushsethia/TheClimb/src/ClimbGame/obj/Debug/net9.0/ClimbGame.AssemblyInfo.cs
+/Users/kanushsethia/TheClimb/src/ClimbGame/obj/Debug/net9.0/ClimbGame.csproj.CoreCompileInputs.cache

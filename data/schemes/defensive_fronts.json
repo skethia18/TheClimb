@@ -1,0 +1,136 @@
+{
+    "cards": [
+      {
+        "id": "four_three_over",
+        "name": "4-3 Over",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 2,
+        "tags": ["four_man_line", "even", "gap_control"],
+        "beats": ["inside_zone", "power_g"],
+        "struggles_against": ["outside_zone", "rpo"],
+        "synergies": ["cover_2", "tampa_2"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "four_three_under",
+        "name": "4-3 Under",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 2,
+        "tags": ["four_man_line", "even", "strong_side_lb"],
+        "beats": ["power_g", "counter_h"],
+        "struggles_against": ["outside_zone", "rpo"],
+        "synergies": ["cover_3", "cover_2"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "three_four_base",
+        "name": "3-4 Base",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 3,
+        "tags": ["three_man_line", "odd", "olb_versatility"],
+        "beats": ["power_g", "counter_h"],
+        "struggles_against": ["inside_zone", "spread_formations"],
+        "synergies": ["fire_zone_blitz", "cover_1"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "three_three_five",
+        "name": "3-3-5 / Odd Stack",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 3,
+        "tags": ["three_man_line", "odd", "lb_stack", "versatile"],
+        "beats": ["spread_formations", "rpo"],
+        "struggles_against": ["power_run", "heavy_personnel"],
+        "synergies": ["fire_zone_blitz", "cover_3"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "bear_46",
+        "name": "Bear / 46",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 4,
+        "tags": ["overloaded", "gap_control", "aggressive"],
+        "beats": ["inside_zone", "lead_iso", "power_g"],
+        "struggles_against": ["outside_zone", "screen_game", "spread"],
+        "synergies": ["zero_blitz", "cover_0"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "wide_nine_tite",
+        "name": "Wide-9 / Tite Front",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 3,
+        "tags": ["pass_rush", "edge_heavy", "interior_gap"],
+        "beats": ["outside_zone", "toss_pitch"],
+        "struggles_against": ["inside_zone", "power_g", "trap"],
+        "synergies": ["cover_2", "fire_zone_blitz"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "nickel_425",
+        "name": "Nickel (4-2-5)",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 2,
+        "tags": ["sub_package", "five_db", "pass_defense"],
+        "beats": ["spread_formations", "three_wide"],
+        "struggles_against": ["heavy_personnel", "power_run"],
+        "synergies": ["cover_3", "quarters"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "dime",
+        "name": "Dime / Sub-Package",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 3,
+        "tags": ["sub_package", "six_db", "passing_down"],
+        "beats": ["four_wide", "empty_backfield"],
+        "struggles_against": ["heavy_run", "te_heavy"],
+        "synergies": ["cover_2", "cover_1"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "goal_line_62",
+        "name": "Goal Line (6-2)",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 1,
+        "tags": ["situational", "goal_line", "heavy_box"],
+        "beats": ["lead_iso", "power_g", "qb_sneak"],
+        "struggles_against": ["fade_routes", "play_action"],
+        "synergies": ["cover_0"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "spy_qb_contain",
+        "name": "SPY / QB Contain",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 3,
+        "tags": ["situational", "qb_spy", "mobile_qb_counter"],
+        "beats": ["qb_scramble", "boot_naked", "rpo"],
+        "struggles_against": ["pocket_passers", "quick_game"],
+        "synergies": ["cover_1", "cover_3"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "interior_stunt",
+        "name": "Interior Stunt (Twist/X)",
+        "library": "DRGC",
+        "type": "defensive_front",
+        "install_difficulty": 3,
+        "tags": ["pass_rush", "stunt", "interior_pressure"],
+        "beats": ["slow_developing", "max_protect"],
+        "struggles_against": ["quick_game", "screen_game"],
+        "synergies": ["fire_zone_blitz", "wide_nine_tite"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      }
+    ]
+  }

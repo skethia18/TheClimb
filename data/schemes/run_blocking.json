@@ -1,0 +1,148 @@
+{
+    "cards": [
+      {
+        "id": "inside_zone",
+        "name": "Inside Zone",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 2,
+        "tags": ["zone", "gap", "interior"],
+        "beats": ["even_fronts", "two_gap"],
+        "struggles_against": ["penetrating_dline", "slanting"],
+        "synergies": ["rpo", "split_zone"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "outside_zone",
+        "name": "Outside Zone",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 2,
+        "tags": ["zone", "edge", "stretch"],
+        "beats": ["odd_fronts", "one_gap"],
+        "struggles_against": ["fast_flowing_lbs", "wide_nines"],
+        "synergies": ["split_zone", "boot_naked"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "power_g",
+        "name": "Power (G Scheme)",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 3,
+        "tags": ["gap", "pull", "physical"],
+        "beats": ["under_fronts", "light_boxes"],
+        "struggles_against": ["bear_front", "stacked_boxes"],
+        "synergies": ["boot_naked", "play_action"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "counter_h",
+        "name": "Counter (H Scheme)",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 3,
+        "tags": ["gap", "pull", "misdirection"],
+        "beats": ["aggressive_pursuit", "over_pursuit"],
+        "struggles_against": ["disciplined_fronts", "two_gap"],
+        "synergies": ["power_g", "jet_sweep"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "trap",
+        "name": "Trap",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 3,
+        "tags": ["gap", "interior", "misdirection"],
+        "beats": ["four_three_over", "upfield_dline"],
+        "struggles_against": ["two_gap", "disciplined_fronts"],
+        "synergies": ["counter_h", "power_g"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "lead_iso",
+        "name": "Lead / Iso",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 2,
+        "tags": ["gap", "fb_heavy", "downhill"],
+        "beats": ["light_boxes", "single_high_safeties"],
+        "struggles_against": ["stacked_boxes", "bear_front"],
+        "synergies": ["power_g", "play_action"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "jet_sweep",
+        "name": "Jet Sweep / Orbit Motion",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 3,
+        "tags": ["edge", "speed", "motion"],
+        "beats": ["slow_pursuit", "inside_heavy_fronts"],
+        "struggles_against": ["disciplined_edge", "fast_corners"],
+        "synergies": ["counter_h", "rpo"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "toss_pitch",
+        "name": "Toss / Pitch Series",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 2,
+        "tags": ["edge", "speed_back", "perimeter"],
+        "beats": ["interior_heavy_fronts", "slow_edge_defenders"],
+        "struggles_against": ["athletic_edge", "fast_pursuit"],
+        "synergies": ["jet_sweep", "outside_zone"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "qb_draw_sneak",
+        "name": "QB Draw / Sneak",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 1,
+        "tags": ["situational", "short_yardage", "qb_run"],
+        "beats": ["light_boxes", "pass_rush_heavy"],
+        "struggles_against": ["stacked_boxes", "goal_line_fronts"],
+        "synergies": ["rpo", "inside_zone"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "split_zone",
+        "name": "Split Zone (TE Kick-Out)",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 3,
+        "tags": ["zone", "te_heavy", "misdirection"],
+        "beats": ["even_fronts", "aggressive_edge"],
+        "struggles_against": ["light_te_side", "fast_lbs"],
+        "synergies": ["inside_zone", "outside_zone"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "pin_and_pull",
+        "name": "Pin and Pull",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 4,
+        "tags": ["zone", "pull", "perimeter", "elite_ol"],
+        "beats": ["wide_front_alignment", "over_pursuit"],
+        "struggles_against": ["athletic_interior", "fast_lbs"],
+        "synergies": ["outside_zone", "toss_pitch"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      },
+      {
+        "id": "wildcat",
+        "name": "Wildcat Package",
+        "library": "RGC",
+        "type": "run_blocking",
+        "install_difficulty": 2,
+        "tags": ["wildcard", "trick", "direct_snap"],
+        "beats": ["pass_rush_heavy", "unprepared_defenses"],
+        "struggles_against": ["disciplined_gap_control", "prepared_defenses"],
+        "synergies": ["jet_sweep", "toss_pitch"],
+        "mastery_thresholds": { "basic": 30, "consistent": 60, "elite": 85 }
+      }
+    ]
+  }

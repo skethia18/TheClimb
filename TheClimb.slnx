@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClimbApp/ClimbApp.csproj" />
+    <Project Path="src/ClimbEngine/ClimbEngine.csproj" />
+    <Project Path="src/ClimbGame/ClimbGame.csproj" />
+  </Folder>
+</Solution>

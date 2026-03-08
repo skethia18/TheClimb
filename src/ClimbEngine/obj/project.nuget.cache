@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "PxilUuiV+lI=",
+  "success": true,
+  "projectFilePath": "/Users/kanushsethia/TheClimb/src/ClimbEngine/ClimbEngine.csproj",
+  "expectedPackageFiles": [
+    "/Users/kanushsethia/.nuget/packages/raylib-cs/7.0.2/raylib-cs.7.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}
